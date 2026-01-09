@@ -1,0 +1,103 @@
+/* Make the add task button look cooler */
+#add-task 
+{
+    -fx-background-color: #4CAF50; /* nice green color */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px;
+}
+
+#add-task:hover 
+{
+    -fx-background-color: #45A049; /* darker green when hovered */
+}
+
+/* Make the remove task button cooler */
+#remove-task
+{
+    -fx-background-color: #e68019; /* ORANGEEE */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px;
+}
+
+#remove-task:hover
+{
+    -fx-background-color: #e74118; /* Darker orange !!! */
+}
+
+#complete-task
+{
+    -fx-background-color: #1e6ce1; /* Blue */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px;
+}
+
+#complete-task:hover
+{
+    -fx-background-color: #320af5; /* Blue but darker */
+}
+
+#view-tasks
+{
+    -fx-background-color: #e91695; /* Pink */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px;
+}
+
+#view-tasks:hover
+{
+    -fx-background-color: #fb0473; /* Dark pink */
+}
+
+#view-completed
+{
+    -fx-background-color: #f2d113; /* Yellow */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px;  
+}
+
+#view-completed:hover
+{
+    -fx-background-color: #c1a70b; /* Yellow but slightly darker */
+}
+
+#quit-button
+{
+    -fx-background-color: #d856eb; /* PURPLE */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 200px;
+    -fx-padding: 10px; 
+}
+
+#quit-button:hover
+{
+    -fx-background-color: #bc0098; /* PURPLE dark */
+}
+
+#quit-popup
+{
+    -fx-background-color: #c8412d; /* This is supposed to be omni man's red */
+    -fx-text-fill: white;
+}
